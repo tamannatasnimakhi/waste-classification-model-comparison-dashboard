@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/
+dataset-resized/
+dataset-resized.zip
+data_split/
+outputs/models/
+*.keras
